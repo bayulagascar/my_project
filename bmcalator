@@ -1,0 +1,7 @@
+height = input()
+H = float(height)
+weight = input()
+W = int(weight)
+BMI = W / (H * H)
+BMI_int = int(BMI)
+print(BMI_int)
